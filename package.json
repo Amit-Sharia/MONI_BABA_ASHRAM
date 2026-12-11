@@ -33,7 +33,7 @@
     "@aws-sdk/client-s3": "^3.1144.0",
     "@hookform/resolvers": "^5.9.0",
     "@sentry/node": "^11.0.0",
-    "@sentry/react": "^11.0.0",
+    "@sentry/react": "^11.24.0",
     "@types/video.js": "^7.3.58",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^13.0.3",
