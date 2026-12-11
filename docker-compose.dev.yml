@@ -1,0 +1,38 @@
+services:
+  app-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: build
+    container_name: ashram-dev
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+      - "5173:5173"
+    environment:
+      - PORT=4000
+      - NODE_ENV=development
+      - JWT_SECRET=dev_local_jwt_secret_change_in_production
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - DB_PATH=/app/data/db.sqlite
+      - UPLOADS_DIR=/app/data/uploads
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - ./data:/app/data
+    command: npm run dev:full
+    depends_on:
+      - redis
+
+  redis:
+    image: docker.io/library/redis:7-alpine
+    container_name: ashram-dev-redis
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-dev-data:/data
+
+volumes:
+  redis-dev-data:
