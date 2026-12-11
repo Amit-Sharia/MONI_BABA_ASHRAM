@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agenticresourcediscovery.org/schemas/v1/ai-catalog.json",
+  "name": "Sant Baba Moni Sahib Vriddh Anand Ashram",
+  "description": "Registered Indian Public Charitable Trust providing comprehensive elder care, nutrition, healthcare, and dignified shelter for senior citizens since 2005.",
+  "version": "1.0.0",
+  "url": "https://monibabaashram.org",
+  "organization": {
+    "name": "Sant Baba Moni Sahib Vriddh Anand Ashram Trust",
+    "url": "https://monibabaashram.org",
+    "registrationNumber": "E-4442 (Pune)",
+    "taxId": "AAGTS6375Q"
+  },
+  "resources": [
+    {
+      "name": "About Ashram & Trust History",
+      "type": "documentation",
+      "url": "https://monibabaashram.org/about",
+      "description": "Background, mission, trustees, and history since 2005."
+    },
+    {
+      "name": "Ashram Campuses & Facilities",
+      "type": "documentation",
+      "url": "https://monibabaashram.org/locations",
+      "description": "Campuses at Akurdi (Pune), Anandham Hill View Stay (Kalhat, Maval), and the upcoming Lonavala Senior Refuge."
+    },
+    {
+      "name": "Senior Citizen Admission Procedure",
+      "type": "service",
+      "url": "https://monibabaashram.org/admission",
+      "description": "Criteria and application process for admitting elderly citizens in need of care."
+    },
+    {
+      "name": "Section 80G Tax Exemption Donations",
+      "type": "service",
+      "url": "https://monibabaashram.org/donate",
+      "description": "Online donations via Razorpay with instant 80G tax exemption receipt generation."
+    },
+    {
+      "name": "Contact & Grievance Desk",
+      "type": "contact",
+      "url": "https://monibabaashram.org/contact",
+      "description": "Official helpline, address, and email for well-wishers and family members."
+    }
+  ]
+}

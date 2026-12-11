@@ -1,0 +1,17 @@
+{
+  "name": "Vriddhanand Ashram",
+  "short_name": "Vriddhanand Ashram",
+  "description": "Vriddhanand Ashram Trust — Senior Care & Elder Welfare NGO in Pune, Maharashtra. 80G Tax Exempt Donations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Sant Baba Moni Sahib Vriddh Anand Ashram
+# Official public crawler directives
+User-agent: *
+Allow: /
+
+Sitemap: https://monibabaashram.org/sitemap.xml
