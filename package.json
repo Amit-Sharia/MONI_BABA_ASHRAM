@@ -99,6 +99,6 @@
     "vite": "^8.1.1"
   },
   "optionalDependencies": {
-    "cloudinary": "^2.10.1"
+    "cloudinary": "^2.11.0"
   }
 }
