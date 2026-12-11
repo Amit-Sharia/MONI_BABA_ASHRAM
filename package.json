@@ -30,7 +30,7 @@
     "start:cluster": "node server/cluster.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1144.0",
+    "@aws-sdk/client-s3": "^3.1186.0",
     "@hookform/resolvers": "^5.9.0",
     "@sentry/node": "^11.0.0",
     "@sentry/react": "^11.0.0",
